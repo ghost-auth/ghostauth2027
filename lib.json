@@ -30,7 +30,7 @@
     "version_size": 10.0
   },
   "mandatory_update": {
-    "version": "1.0.4",
+    "version": "21.5.0",
     "apk_url": "https://gitlab.com/ghostbotbetaff-group/ghostauth2027/-/raw/main/app-release.apk",
     "fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
     "changelog": "• إضافة ميزات جديدة وتحديثات أداء\n• رفع أمان واستقرار التطبيق"

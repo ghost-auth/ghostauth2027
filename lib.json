@@ -10,7 +10,7 @@
   "video_version": "4.0.0",
   "mandatory_transfer": false,
   "mandatory_transfer_url": "",
-  "show_message": false,
+  "show_message": true,
   "message_text": "🟢 GHOST BOT x21 — SERVICE RESTORED\n\nThe service is back online! The cause of the issue has been identified.\n\n⚠️ Currently, you may experience no sound in the lobby and may be unable to enter matches while using the bot.\n\nThese issues will be fixed in a future update. Thank you for your patience and support.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🟢 GHOST BOT x21 — عودة الخدمة\n\nتمت إعادة تشغيل الخدمة من جديد، وتم تحديد سبب المشكلة.\n\n⚠️ حالياً، قد تلاحظ عدم وجود صوت في اللوبي وعدم القدرة على الدخول إلى المباريات عند استخدام البوت.\n\nسيتم إصلاح هذه المشاكل في تحديث قادم. شكراً لصبركم ودعمكم.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🟢 GHOST BOT x21 — SERVICE WAPAS CHALU\n\nService dobara online ho gayi hai! Problem ka reason identify kar liya gaya hai.\n\n⚠️ Filhaal lobby mein sound nahi aa sakti aur bot use karte waqt match mein entry nahi ho sakti.\n\nYe problems upcoming update mein fix kar di jayengi. Aapke patience aur support ke liye shukriya."
     "redirect": "https://key-ghostbot.vercel.app/",
     "faq": "https://ghostfree.free.bg/Questions.html",

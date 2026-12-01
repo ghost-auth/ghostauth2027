@@ -30,15 +30,15 @@
     "version_size": 10.0
   },
   "mandatory_update": {
-    "version": "1.0.4",
-    "apk_url": "https://gitlab.com/ghostbotbetaff-group/ghostauth2027/-/raw/main/app-release.apk",
+    "version": "1.0.9",
+    "apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
     "fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
-    "changelog": "• إضافة ميزات جديدة وتحديثات أداء\n• رفع أمان واستقرار التطبيق"
+    "changelog": "ء\n• رفع أمان واستقرار التطبيق"
   },
   "nermoro_update": {
-    "nermoro_apk": "2.1.0",
+    "nermoro_apk": "2.0.17",
     "nermoro_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
     "nermoro_fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
-    "nermoro_changelog": "• Major security improvements and performance updates.\n• Fixed connection drop issues.\n• Enhanced UI stability and glassmorphism design."
+    "nermoro_changelog": "• Major security improvements and performance updates."
   }
 }

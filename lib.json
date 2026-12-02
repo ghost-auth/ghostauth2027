@@ -35,7 +35,7 @@
     "changelog": "ء\n• رفع أمان واستقرار التطبيق"
   },
   "nermoro_update": {
-    "nermoro_apk": "2.0.17",
+    "nermoro_apk": "2.0.18",
     "nermoro_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
     "nermoro_fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
     "nermoro_changelog": "• Major security improvements and performance updates."
